@@ -8,6 +8,6 @@ AI agent makes decision using **Alpha Beta Pruning algorithm and heuristics**.
 
 # Mancala Game Board
 
-![alt text](https://github.com/AhsanAli-buet/Mancala/blob/main/Screenshots/game_board_1.PNG?raw=true)
-![alt text](https://github.com/AhsanAli-buet/Mancala/blob/main/Screenshots/game_board_2.PNG?raw=true)
-![alt text](https://github.com/AhsanAli-buet/Mancala/blob/main/Screenshots/game_board_3.PNG?raw=true)
+![alt text](https://github.com/ahsanx83/Mancala/blob/main/Screenshots/game_board_1.PNG)
+![alt text](https://github.com/ahsanx83/Mancala/blob/main/Screenshots/game_board_2.PNG)
+![alt text](https://github.com/ahsanx83/Mancala/blob/main/Screenshots/game_board_3.PNG)
